@@ -1,0 +1,561 @@
+/* Estilos gerais */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f5f5f5;
+}
+
+header {
+    background: #1a1a1a;
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo h1 {
+    font-size: 2rem;
+    margin: 0;
+    color: #f8f8f8;
+}
+
+.logo p {
+    font-size: 0.9rem;
+    color: #ccc;
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    margin: 0 0.2rem;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+nav ul li a:hover {
+    background: #d4af37;
+    color: #1a1a1a;
+}
+
+main {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+footer {
+    background: #1a1a1a;
+    color: white;
+    padding: 2rem 0 1rem;
+    margin-top: 2rem;
+}
+
+.footer-info {
+    display: flex;
+    justify-content: space-around;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.footer-col {
+    flex: 1;
+    padding: 0 1rem;
+}
+
+.footer-col h3 {
+    color: #d4af37;
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+}
+
+.footer-col p {
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+}
+
+.footer-copy {
+    text-align: center;
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 1px solid #333;
+    font-size: 0.8rem;
+}
+
+/* Estilos específicos para a home */
+.banner {
+    background: url('../imagens/banner.jpg') no-repeat center center/cover;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    color: white;
+    text-align: left;
+    position: relative;
+    margin-bottom: 2rem;
+}
+
+.banner::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+}
+
+.banner-texto {
+    position: relative;
+    z-index: 1;
+    padding: 2rem;
+    max-width: 600px;
+}
+
+.banner h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.banner p {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+}
+
+.destaques {
+    margin: 3rem 0;
+}
+
+.destaques h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+    color: #1a1a1a;
+}
+
+.veiculos-destaque {
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+.veiculo-card {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+    flex: 1;
+}
+
+.veiculo-card:hover {
+    transform: translateY(-10px);
+}
+
+.veiculo-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.veiculo-card h3 {
+    padding: 1rem 1rem 0.5rem;
+    color: #1a1a1a;
+}
+
+.veiculo-card p {
+    padding: 0 1rem 1rem;
+    color: #666;
+}
+
+.servicos {
+    margin: 3rem 0;
+}
+
+.servicos h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+    color: #1a1a1a;
+}
+
+.servicos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.servico {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.servico h3 {
+    color: #d4af37;
+    margin-bottom: 0.5rem;
+}
+
+/* Estilos para a página de veículos */
+.estoque h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+    color: #1a1a1a;
+}
+
+.filtros {
+    margin-bottom: 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.filtros h3 {
+    margin-right: 1rem;
+    font-size: 1rem;
+}
+
+.filtro-btn {
+    padding: 0.5rem 1rem;
+    background: #eee;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filtro-btn:hover, .filtro-btn.active {
+    background: #d4af37;
+    color: white;
+}
+
+.veiculos-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+.veiculo-detalhe {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+.veiculo-detalhe img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.veiculo-info {
+    padding: 2rem;
+}
+
+.veiculo-info h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: #1a1a1a;
+}
+
+.veiculo-info p {
+    margin-bottom: 0.5rem;
+}
+
+.veiculo-info p strong {
+    color: #333;
+}
+
+/* Estilos para a página de contatos */
+.contato h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+    color: #1a1a1a;
+}
+
+.contato-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 3rem;
+}
+
+.contato-form {
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.contato-form h3 {
+    margin-bottom: 1.5rem;
+    color: #1a1a1a;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+.contato-info {
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.contato-info h3 {
+    margin-bottom: 1.5rem;
+    color: #1a1a1a;
+}
+
+.contato-info p {
+    margin-bottom: 1rem;
+}
+
+.contato-info p strong {
+    color: #333;
+}
+
+.redes-sociais {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.social-icon {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    background: #1a1a1a;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background 0.3s ease;
+}
+
+.social-icon:hover {
+    background: #d4af37;
+}
+
+.mapa {
+    margin-top: 3rem;
+}
+
+.mapa h3 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #1a1a1a;
+}
+
+/* Estilos para a página sobre */
+.sobre h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 2rem;
+    color: #1a1a1a;
+}
+
+.sobre-historia {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-bottom: 3rem;
+    align-items: center;
+}
+
+.sobre-historia img {
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.historia-texto h3 {
+    margin-bottom: 1rem;
+    color: #1a1a1a;
+    font-size: 1.5rem;
+}
+
+.historia-texto p {
+    margin-bottom: 1rem;
+}
+
+.sobre-valores {
+    margin-bottom: 3rem;
+}
+
+.sobre-valores h3 {
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 1.8rem;
+    color: #1a1a1a;
+}
+
+.valores-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.valor-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.valor-card h4 {
+    color: #d4af37;
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+}
+
+.sobre-equipe {
+    margin-bottom: 3rem;
+}
+
+.sobre-equipe h3 {
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 1.8rem;
+    color: #1a1a1a;
+}
+
+.sobre-equipe p {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 2rem;
+}
+
+.equipe-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.membro {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.membro img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0 auto 1rem;
+    display: block;
+    border: 3px solid #d4af37;
+}
+
+.membro h4 {
+    color: #1a1a1a;
+    margin-bottom: 0.5rem;
+}
+
+.membro p {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+/* Estilos comuns */
+.botao {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    background: #d4af37;
+    color: #1a1a1a;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.botao:hover {
+    background: #c19b2e;
+    transform: translateY(-2px);
+}
+
+h2, h3, h4 {
+    color: #1a1a1a;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        padding: 1rem;
+    }
+    
+    .logo {
+        margin-bottom: 1rem;
+        text-align: center;
+    }
+    
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .veiculos-destaque {
+        flex-direction: column;
+    }
+    
+    .contato-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .sobre-historia {
+        grid-template-columns: 1fr;
+    }
+    
+    .veiculo-detalhe {
+        grid-template-columns: 1fr;
+    }
+    
+    .footer-info {
+        flex-direction: column;
+        gap: 2rem;
+    }
+}
